@@ -1,5 +1,5 @@
 ---
-title: 'Pacing Branch Parallelism in LLM Serving'
+title: "Pacing Branch Parallelism in LLM Serving"
 authors:
   - key: swapnilgandhi
   - name: Siva Hari
@@ -20,6 +20,12 @@ materials:
   - name: code
     url: https://github.com/Swapnil-Gandhi/PACE
     type: code
+  - name: NeurIPS
+    url: https://neurips.cc/virtual/2026/poster/149213
+    type: file-alt
+  - name: OpenReview
+    url: https://openreview.net/forum?id=s3hkn23fkN
+    type: file-alt
 tags:
   - AI-systems
   - parallel-compute

@@ -1,5 +1,5 @@
 ---
-title: 'SOLAR: AI-Powered Speed-of-Light Performance Analysis'
+title: "SOLAR: AI-Powered Speed-of-Light Performance Analysis"
 authors:
   - name: Qijing Huang
   - name: Sana Damani
@@ -13,9 +13,9 @@ authors:
   - name: Edward C Lin
   - name: Humphrey Shi
   - key: christoskozyrakis
-venue: preprint
+venue: neurips
 year: 2026
-date: 2026-06-24
+date: 2026-12-08
 doi: 10.48550/arXiv.2606.26383
 thumbnail: True
 materials:
@@ -24,6 +24,12 @@ materials:
     type: file-pdf
   - name: arXiv
     url: https://doi.org/10.48550/arXiv.2606.26383
+    type: file-alt
+  - name: NeurIPS
+    url: https://neurips.cc/virtual/2026/poster/155686
+    type: file-alt
+  - name: OpenReview
+    url: https://openreview.net/forum?id=3gVc9ylFKl
     type: file-alt
 tags:
   - architecture

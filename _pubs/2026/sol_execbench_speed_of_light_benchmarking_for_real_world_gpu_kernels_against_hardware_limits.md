@@ -1,5 +1,5 @@
 ---
-title: 'SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits'
+title: "SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits"
 authors:
   - name: Edward Lin
   - name: Sahil Modi
@@ -34,9 +34,9 @@ authors:
   - name: Michael Lightstone
   - key: christoskozyrakis
   - name: Humphrey Shi
-venue: preprint
+venue: neuripsdatasets
 year: 2026
-date: 2026-03-19
+date: 2026-12-08
 doi: 10.48550/arXiv.2603.19173
 thumbnail: True
 materials:
@@ -45,6 +45,12 @@ materials:
     type: file-pdf
   - name: arXiv
     url: https://doi.org/10.48550/arXiv.2603.19173
+    type: file-alt
+  - name: NeurIPS
+    url: https://neurips.cc/virtual/2026/poster/139395
+    type: file-alt
+  - name: OpenReview
+    url: https://openreview.net/forum?id=TE8B0CjNsw
     type: file-alt
 tags:
   - architecture

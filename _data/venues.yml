@@ -610,3 +610,10 @@ arvlsi:
   bibtex:
     type: inproceedings
     venue: booktitle
+
+neuripsdatasets:
+  short: NeurIPS (Evaluations and Datasets)
+  full: Conference on Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track
+  bibtex:
+    type: inproceedings
+    venue: booktitle

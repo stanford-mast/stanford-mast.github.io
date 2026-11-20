@@ -1,14 +1,14 @@
 ---
-title: 'Improving Efficiency of GPU Kernel Optimization Agents using a Domain-Specific Language and Speed-of-Light Guidance'
+title: "Efficient Agentic GPU Kernel Optimization with a Compact Domain-Specific Language and Speed-of-Light Guidance"
 authors:
   - name: Siva Kumar Sastry Hari
   - name: Vignesh Balaji
   - name: Sana Damani
   - name: Qijing Huang
   - key: christoskozyrakis
-venue: preprint
+venue: neurips
 year: 2026
-date: 2026-03-30
+date: 2026-12-08
 doi: 10.48550/arXiv.2603.29010
 thumbnail: True
 materials:
@@ -17,6 +17,12 @@ materials:
     type: file-pdf
   - name: arXiv
     url: https://doi.org/10.48550/arXiv.2603.29010
+    type: file-alt
+  - name: NeurIPS
+    url: https://neurips.cc/virtual/2026/poster/148269
+    type: file-alt
+  - name: OpenReview
+    url: https://openreview.net/forum?id=z71DjAr4OZ
     type: file-alt
 tags:
   - OS
