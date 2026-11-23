@@ -74,6 +74,9 @@ We conduct research in <strong>computer architecture and computer systems</stron
               <p class="headshot"><img src="/imgs/people/{{person[0]}}.jpg" alt="" /></p>
               <p class="name">{{person[1].name}}</p>
               <p class="title">{{person[1].title}}</p>
+              {% if person[1].note %}
+                    <p class="note" style="font-size: 0.85em; color: #666; margin-top: 2px;">{{person[1].note}}</p>
+              {% endif %}
             </a>
           </div>
         {% endunless %}

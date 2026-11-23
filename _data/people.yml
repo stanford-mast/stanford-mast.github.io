@@ -17,6 +17,22 @@ swapnilgandhi:
   url: https://swapnilgandhi.com/
   title: PhD Student
 
+calebwinston:
+  name: Caleb Winston
+  url: https://calebwin.github.io
+  title: PhD Student
+
+jonathanaimuyo:
+  name: Jonathan Aimuyo
+  url: https://www.linkedin.com/in/osayamenaimuyo/
+  title: PhD Student
+
+yuzhenmao:
+  name: Yuzhen Mao
+  url: https://yuzhenmao.github.io
+  title: PhD Student
+  note: Coadvised with Azalia Mirhoseini
+
 zhiqiangxie:
   name: Zhiqiang Xie
   url: https://zhiqiangxie.com
@@ -24,22 +40,12 @@ zhiqiangxie:
   alumni: true
   next: Engineer at Meta MSL
 
-calebwinston:
-  name: Caleb Winston
-  url: https://calebwin.github.io
-  title: PhD Student
-
 athinagorasskiadopoulos:
   name: Athinagoras Skiadopoulos
   url: https://stanford.edu/~askiad/
   title: PhD Student
   alumni: true
   next: Researcher at NVIDIA
-
-jonathanaimuyo:
-  name: Jonathan Aimuyo
-  url: https://www.linkedin.com/in/osayamenaimuyo/
-  title: PhD Student
 
 markzhao:
   name: Mark Zhao
