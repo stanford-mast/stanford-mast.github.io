@@ -2,6 +2,9 @@
 #     Description of pinned news items.
 
 #     More text can be added here to provide additional context or details about the news item.
+- date: 2026-11-24
+  desc: >
+    Congratulations to [Dr Zhiqiang Xie](https://zhiqiangxie.com/) on submitting his PhD thesis titled "[From Stateless to Stateful: Systems for LLM Serving](https://searchworks.stanford.edu/view/in00001536857)". Zhiqiang is joining Meta.
 - date: 2026-08-1
   desc: > 
     Our paper on the [IX Dataplane OS](https://mast.stanford.edu/pubs/ix_a_protected_dataplane_os_for_high_throughput_and_low_latency/) was inducted into the [ACM SIGOPS Hall of Fame](https://www.sigops.org/awards/hof/).    
