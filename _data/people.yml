@@ -12,11 +12,6 @@ christoskozyrakis:
   title:  Professor
 
 # PhDs
-swapnilgandhi:
-  name: Swapnil Gandhi
-  url: https://swapnilgandhi.com/
-  title: PhD Student
-
 calebwinston:
   name: Caleb Winston
   url: https://calebwin.github.io
@@ -32,6 +27,13 @@ yuzhenmao:
   url: https://yuzhenmao.github.io
   title: PhD Student
   note: Coadvised with Azalia Mirhoseini
+
+swapnilgandhi:
+  name: Swapnil Gandhi
+  url: https://swapnilgandhi.com/
+  title: PhD Student
+  alumni: true
+  next: Co-founder at OnRails
 
 zhiqiangxie:
   name: Zhiqiang Xie
